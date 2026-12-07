@@ -422,7 +422,7 @@
             <div class="glass-panel rounded-3xl p-5 sm:p-6 mb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-cyan-400/40">
                 <div>
                     <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono text-[11px]">ADMIN ACTIVE</span>
-                    <span class="text-xs font-mono text-slate-400 ml-2" id="adminRecordCount">1 Students Saved</span>
+                    <span class="text-xs font-mono text-slate-400 ml-2" id="adminRecordCount">2 Students Saved</span>
                     <span class="text-xs font-mono ml-2 text-emerald-400" id="syncStatusBadge">• AUTO-SYNC READY (accstatus/update)</span>
                     <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Teacher Result Console</h2>
                 </div>
@@ -512,6 +512,15 @@
                     </div>
                     <div id="adminStudentList" class="space-y-2.5 overflow-y-auto max-h-[460px] pr-1 flex-1"><div class="p-3 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-center justify-between gap-2">
                     <div class="min-w-0">
+                        <div class="font-mono text-xs font-bold text-cyan-300">87654321 <span class="text-[10px] text-slate-400">(4 lines)</span></div>
+                        <div class="text-sm text-white truncate">ugsguaguug</div>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button onclick="editStudentRecord('87654321')" class="px-2.5 py-1.5 rounded-lg bg-cyan-500/15 text-cyan-300 text-xs cursor-pointer"><i class="fa-solid fa-pen"></i></button>
+                        <button onclick="deleteStudentRecord('87654321')" class="px-2.5 py-1.5 rounded-lg bg-rose-500/15 text-rose-300 text-xs cursor-pointer"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div><div class="p-3 rounded-2xl bg-slate-900/80 border border-slate-800 flex items-center justify-between gap-2">
+                    <div class="min-w-0">
                         <div class="font-mono text-xs font-bold text-cyan-300">987654321 <span class="text-[10px] text-slate-400">(3 lines)</span></div>
                         <div class="text-sm text-white truncate">sajjad</div>
                     </div>
@@ -560,6 +569,31 @@
     <script>
         /* STUDENT_DATA_START */
         const embeddedStudentResults = {
+          "87654321": {
+                    "status": "PASS",
+                    "lines": [
+                              {
+                                        "label": "01. Student Name",
+                                        "value": "ugsguaguug",
+                                        "highlight": "text-white font-bold"
+                              },
+                              {
+                                        "label": "02. Roll Number",
+                                        "value": "jvsviavi",
+                                        "highlight": "text-slate-200"
+                              },
+                              {
+                                        "label": "03. Marks / Grade",
+                                        "value": "gisvisvisig",
+                                        "highlight": "text-slate-200"
+                              },
+                              {
+                                        "label": "Line 4",
+                                        "value": "fufucuug",
+                                        "highlight": "text-slate-200"
+                              }
+                    ]
+          },
           "987654321": {
                     "status": "PASS",
                     "lines": [
