@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <title>AETHER UNI | Futuristic Student Result Portal</title>
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <script>
@@ -124,11 +122,9 @@
 </head>
 <body class="cyber-grid min-h-screen flex flex-col justify-between relative selection:bg-cyan-500 selection:text-slate-950">
 
-    <!-- Ambient Glowing Orbs -->
     <div class="fixed top-[-10%] left-[-10%] w-[450px] h-[450px] rounded-full bg-cyan-500/10 blur-[120px] pointer-events-none z-0"></div>
     <div class="fixed bottom-[10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-violet-600/15 blur-[140px] pointer-events-none z-0"></div>
 
-    <!-- Toast Notification -->
     <div id="toastNotification" class="fixed top-24 right-5 z-50 transform translate-x-[150%] transition-transform duration-300 max-w-sm w-full">
         <div class="glass-panel border-rose-500/60 bg-slate-900/95 rounded-2xl p-4 flex items-start gap-3 shadow-2xl">
             <div class="w-9 h-9 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0 mt-0.5">
@@ -144,7 +140,6 @@
         </div>
     </div>
 
-    <!-- Navigation Bar -->
     <header class="sticky top-0 z-40 glass-panel border-b border-cyan-500/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <a href="#portal" class="flex items-center gap-3 group">
@@ -157,7 +152,7 @@
                     <span class="font-display font-bold text-lg sm:text-xl tracking-wider text-white block leading-none">
                         AETHER<span class="text-cyan-400">UNI</span>
                     </span>
-                    <span class="text-[11px] font-mono text-slate-400 tracking-widest uppercase">Academic Portal v5.0</span>
+                    <span class="text-[11px] font-mono text-slate-400 tracking-widest uppercase">Academic Portal v5.1</span>
                 </div>
             </a>
 
@@ -189,7 +184,6 @@
     </header>
 
     <main class="relative z-10">
-        <!-- Hero & Result Lookup -->
         <section id="portal" class="pt-14 pb-20 sm:pt-20 sm:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
@@ -280,7 +274,6 @@
             </div>
         </section>
 
-        <!-- Stats Section -->
         <section id="analytics" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest">Live Class Telemetry</span>
@@ -334,7 +327,6 @@
             </div>
         </section>
 
-        <!-- Guidelines Section -->
         <section id="guidelines" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
             <div class="grid lg:grid-cols-12 gap-8 items-start">
                 <div class="lg:col-span-5 space-y-4">
@@ -361,7 +353,6 @@
             </div>
         </section>
 
-        <!-- Faculty Section -->
         <section id="faculty" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/60">
             <div class="glass-panel rounded-3xl p-6 sm:p-10">
                 <div class="flex flex-col md:flex-row items-center gap-8">
@@ -380,7 +371,6 @@
         </section>
     </main>
 
-    <!-- Footer -->
     <footer class="border-t border-slate-800/80 bg-slate-950/90 py-8 px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-mono">
             <span>AETHER UNIVERSITY RESULT SYSTEM • GITHUB PAGES</span>
@@ -393,7 +383,6 @@
         </div>
     </footer>
 
-    <!-- RESULT POPUP MODAL -->
     <div id="resultModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
         <div id="resultModalContent" class="glass-panel border-cyan-400/40 rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
             <div class="flex items-center justify-between pb-4 border-b border-slate-800">
@@ -419,7 +408,6 @@
         </div>
     </div>
 
-    <!-- HIDDEN TEACHER LOGIN MODAL -->
     <div id="teacherLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
         <div class="glass-panel border-cyan-400/40 rounded-3xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl">
             <div class="flex items-center justify-between pb-4 border-b border-slate-800">
@@ -444,13 +432,13 @@
         </div>
     </div>
 
-    <!-- HIDDEN TEACHER ADMIN PANEL -->
     <div id="teacherAdminPanel" class="fixed inset-0 z-50 hidden bg-slate-950/95 backdrop-blur-xl overflow-y-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div class="glass-panel rounded-3xl p-5 sm:p-6 mb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-cyan-400/40">
                 <div>
                     <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono text-[11px]">ADMIN ACTIVE</span>
                     <span class="text-xs font-mono text-slate-400 ml-2" id="adminRecordCount">0 Students Saved</span>
+                    <span class="text-xs font-mono ml-2" id="syncStatusBadge"></span>
                     <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Teacher Result Console</h2>
                 </div>
 
@@ -525,7 +513,6 @@
         </div>
     </div>
 
-    <!-- GITHUB AUTO-SYNC CONFIG MODAL -->
     <div id="githubSyncModal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-slate-950/90 backdrop-blur-md">
         <div class="glass-panel border-violet-400/50 rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl">
             <div class="flex items-center justify-between pb-3 border-b border-slate-800">
@@ -580,13 +567,13 @@
             owner: "accstatus",
             repo: "update",
             path: "index.html",
-            token: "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"
+            token: ""
         };
 
         const TEACHER_USER = "admin";
         const TEACHER_PASS = "yaseen321";
-        const STORAGE_KEY = "aether_uni_student_records_v2";
-        const GH_CONFIG_KEY = "aether_uni_gh_config_v2";
+        const STORAGE_KEY = "aether_uni_student_records_v3";
+        const GH_CONFIG_KEY = "aether_uni_gh_config_v3";
 
         let studentResults = loadStudentDatabase();
         let ghConfig = loadGitHubConfig();
@@ -613,11 +600,22 @@
             try {
                 const raw = localStorage.getItem(GH_CONFIG_KEY);
                 if (raw) {
-                    const parsed = JSON.parse(raw);
-                    return { ...DEFAULT_GH_CONFIG, ...parsed };
+                    return { ...DEFAULT_GH_CONFIG, ...JSON.parse(raw) };
                 }
             } catch (e) {}
             return { ...DEFAULT_GH_CONFIG };
+        }
+
+        function updateSyncBadge() {
+            const badge = document.getElementById('syncStatusBadge');
+            if (!badge) return;
+            if (ghConfig.owner && ghConfig.repo && ghConfig.token) {
+                badge.textContent = `• AUTO-SYNC READY (${ghConfig.owner}/${ghConfig.repo})`;
+                badge.className = "text-xs font-mono ml-2 text-emerald-400";
+            } else {
+                badge.textContent = "• TOKEN REQUIRED FOR AUTO-SYNC";
+                badge.className = "text-xs font-mono ml-2 text-amber-400";
+            }
         }
 
         function handleResultSearch(event) {
@@ -710,6 +708,7 @@
         function openTeacherAdminPanel() {
             document.getElementById('teacherAdminPanel').classList.remove('hidden');
             document.body.style.overflow = 'hidden';
+            updateSyncBadge();
             resetAdminForm();
             renderAdminStudentList();
         }
@@ -786,7 +785,7 @@
             if (ghConfig.owner && ghConfig.repo && ghConfig.token) {
                 await syncToGitHubDirect(`Update result for ${roll}`);
             } else {
-                showToast("Saved Locally", `Roll ${roll} saved. Configure GitHub Auto-Sync or Download HTML.`, "emerald");
+                showToast("Token Missing", "Saved in this browser only. Open GitHub Auto-Sync Settings and enter a valid token so students get updates.", "rose");
             }
         }
 
@@ -809,7 +808,7 @@
             if (ghConfig.owner && ghConfig.repo && ghConfig.token) {
                 await syncToGitHubDirect(`Remove result for ${roll}`);
             } else {
-                showToast("Deleted", `Roll ${roll} removed.`, "rose");
+                showToast("Deleted Locally", `Roll ${roll} removed from browser. Add GitHub token to sync live.`, "rose");
             }
         }
 
@@ -845,8 +844,8 @@
         }
 
         function openGitHubSyncModal() {
-            document.getElementById('ghOwnerInput').value = ghConfig.owner || "";
-            document.getElementById('ghRepoInput').value = ghConfig.repo || "";
+            document.getElementById('ghOwnerInput').value = ghConfig.owner || "accstatus";
+            document.getElementById('ghRepoInput').value = ghConfig.repo || "update";
             document.getElementById('ghPathInput').value = ghConfig.path || "index.html";
             document.getElementById('ghTokenInput').value = ghConfig.token || "";
             const m = document.getElementById('githubSyncModal');
@@ -869,6 +868,7 @@
                 token: document.getElementById('ghTokenInput').value.trim()
             };
             localStorage.setItem(GH_CONFIG_KEY, JSON.stringify(ghConfig));
+            updateSyncBadge();
             closeGitHubSyncModal();
             showToast("GitHub Connected", "Auto-sync settings saved.", "emerald");
         }
@@ -898,8 +898,11 @@
                 if (getRes.ok) {
                     const getJson = await getRes.json();
                     existingSha = getJson.sha;
+                } else if (getRes.status === 401 || getRes.status === 403) {
+                    throw new Error("GitHub token invalid or revoked. Generate a new token and update Auto-Sync Settings.");
                 } else if (getRes.status !== 404) {
-                    throw new Error("Failed to check repository file on GitHub");
+                    const errGet = await getRes.json().catch(() => ({}));
+                    throw new Error(errGet.message || "Failed to read repository on GitHub");
                 }
 
                 const htmlContent = buildUpdatedHtmlString();
@@ -923,9 +926,9 @@
                     const errData = await putRes.json().catch(() => ({}));
                     throw new Error(errData.message || "Failed to update file on GitHub");
                 }
-                showToast("Live on GitHub!", "Student data updated directly in GitHub index.html.", "emerald");
+                showToast("Live on GitHub!", "Updated index.html on GitHub. Students will see changes in ~1–2 minutes.", "emerald");
             } catch (err) {
-                showToast("GitHub Sync Error", err.message, "rose");
+                showToast("GitHub Sync Failed", err.message, "rose");
             }
         }
 
@@ -975,7 +978,7 @@
             toast.classList.add('translate-x-0');
 
             clearTimeout(toastTimer);
-            toastTimer = setTimeout(hideToast, 4500);
+            toastTimer = setTimeout(hideToast, 5500);
         }
 
         function hideToast() {
